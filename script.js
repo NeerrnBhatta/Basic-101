@@ -1,4 +1,4 @@
-const API_URL = 'http://65.2.9.184:8080';
+const API_URL = 'https://neer.mayurherbal.online';
 
 // Add numbers via API and save to database
 async function addViaAPI() {
