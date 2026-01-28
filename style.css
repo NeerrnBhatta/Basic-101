@@ -1,0 +1,167 @@
+/* Black & White Theme - Database Module */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Courier New', monospace;
+    background-color: #000;
+    color: #fff;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background-color: #111;
+    border: 2px solid #fff;
+    padding: 40px;
+    max-width: 500px;
+    width: 100%;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 1.5rem;
+    letter-spacing: 2px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #888;
+    font-size: 0.8rem;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+    color: #ccc;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    background-color: #000;
+    border: 1px solid #fff;
+    color: #fff;
+    font-family: 'Courier New', monospace;
+    font-size: 1rem;
+}
+
+input::placeholder {
+    color: #555;
+}
+
+input:focus {
+    outline: none;
+    border-color: #0f0;
+}
+
+.add-btn {
+    width: 100%;
+    padding: 15px;
+    background-color: #fff;
+    color: #000;
+    border: none;
+    font-family: 'Courier New', monospace;
+    font-size: 0.9rem;
+    cursor: pointer;
+    margin-top: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: all 0.2s ease;
+}
+
+.add-btn:hover {
+    background-color: #0f0;
+    color: #000;
+}
+
+.add-btn:active {
+    transform: scale(0.98);
+}
+
+.result {
+    text-align: center;
+    margin-top: 30px;
+    padding: 20px;
+    border: 1px dashed #555;
+}
+
+.result p {
+    font-size: 1.2rem;
+}
+
+#result {
+    font-weight: bold;
+    font-size: 1.5rem;
+    transition: all 0.3s ease;
+}
+
+#result.calculated {
+    color: #0f0;
+    text-shadow: 0 0 10px #0f0;
+}
+
+/* History Section */
+.history-section {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #333;
+}
+
+.history-section h2 {
+    font-size: 1rem;
+    margin-bottom: 5px;
+    color: #0f0;
+}
+
+.history-note {
+    font-size: 0.7rem;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+#history-list {
+    list-style: none;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+#history-list li {
+    padding: 8px 12px;
+    border: 1px solid #333;
+    margin-bottom: 5px;
+    font-size: 0.9rem;
+    background-color: #0a0a0a;
+}
+
+#history-list li:first-child {
+    background-color: #1a1a1a;
+    border-color: #0f0;
+}
+
+#history-list li.loading,
+#history-list li.empty {
+    color: #555;
+    text-align: center;
+    border-style: dashed;
+}
+
+#history-list li.error {
+    color: #f00;
+    text-align: center;
+    border-color: #f00;
+}
